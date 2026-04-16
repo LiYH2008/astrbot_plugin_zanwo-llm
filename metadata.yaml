@@ -1,0 +1,6 @@
+name: astrbot_plugin_zanwo_llm
+desc: QQ点赞插件，修改自Futureppo/astrbot_plugin_zanwo，每天可点50个赞，还能定时自动点赞，也支持 LLM 工具调用
+help: 发送指令 赞我 点赞 
+version: v1.0.9 
+author: Futureppo 和 LiYH2008
+repo: https://github.com/LiYH2008/astrbot_plugin_zanwo-llm
